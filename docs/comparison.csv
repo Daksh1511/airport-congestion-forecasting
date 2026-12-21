@@ -1,0 +1,5 @@
+group,value,unit
+XGBoost,0.8448,AP
+Local,0.8509,AP
+Network,0.8514,AP
+MLP ensemble,0.8538,AP

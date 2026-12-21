@@ -1,0 +1,10 @@
+*
+!/.gitignore
+!/README.md
+!/docs/
+!/docs/index.html
+!/docs/style.css
+!/docs/analysis.py
+!/docs/comparison.csv
+!/docs/study.md
+!/docs/.nojekyll
